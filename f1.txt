@@ -1,1 +1,6 @@
-wdasdwa
+mkdir exp4t
+cd exp4t
+git clone https://github.com/alphainfinite084-droid/exps4.git
+cd exps4
+ls
+git status
